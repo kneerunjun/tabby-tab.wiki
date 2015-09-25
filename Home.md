@@ -25,3 +25,30 @@ Dead simple- use the <tabby-tab></tabby-tab> directive and place in any of the d
      <tabby-tab></tabby-tab>
 </div>
 ```
+
+### Adding content-tabs
+Lastly , boom add some div(s) and you are ready to go!
+``` html
+ <tabby-tab>
+                <div class='tabby-tab-content' tabby-title='Settings and Configuration'>
+                    <p>
+                        TAB NUMBER 1 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, a, recusandae ea velit aliquid voluptatibus dolorum deleniti dolores sapiente delectus veniam praesentium quae modi. Vitae.
+                    </p>
+                </div>
+                <div class='tabby-tab-content' tabby-title='Administration'>
+                    <p>
+                        TAB NUMBER 2 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit voluptatum iure illum repudiandae vero quia at impedit aliquid similique est.
+                    </p>
+                </div>
+                <div class='tabby-tab-content' tabby-title='Miscelleneous'>
+                    <p>
+                        TAB NUMBER 3 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe, molestias.
+                    </p>
+                </div>
+                <div class='tabby-tab-content' tabby-title='Developer'>
+                    <p>
+                        TAB NUMBER 4 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore nesciunt voluptatibus voluptatum eum assumenda. Repudiandae, est, laudantium, beatae, velit voluptatum dicta soluta quaerat nostrum blanditiis similique id possimus.
+                    </p>
+                </div>
+            </tabby-tab>
+```

@@ -29,7 +29,7 @@ Dead simple- use the <tabby-tab></tabby-tab> directive and place in any of the d
 ### Adding content-tabs
 Lastly , boom add some div(s) and you are ready to go!
 ``` html
- <tabby-tab>
+<tabby-tab>
 <div class='tabby-tab-content' tabby-title='Settings and Configuration'>
 <p>TAB NUMBER 1 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, a, recusandae ea velit aliquid voluptatibus dolorum deleniti dolores sapiente delectus veniam praesentium quae modi. Vitae.
 </p>

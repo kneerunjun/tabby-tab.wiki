@@ -48,6 +48,6 @@ Lastly , boom add some div(s) and you are ready to go!
 </div>
 </tabby-tab>
 ```
-Notice how any content for each of the tab content is in a <div>, all what you need to do make it a tab content pane is 
-* mark the <div> with class='tabby-tab-content'
-* to get the appropriate button titles for each of the panes slap tabby-title='Developer' attribute on the same <div>
+Notice how any content for each of the tab content is in a 'div', all what you need to do make it a tab content pane is 
+* mark the 'div' with class='tabby-tab-content'
+* to get the appropriate button titles for each of the panes slap "tabby-title='some title here'" attribute on the same 'div'. The value of the attribute here then goes on to become the title on the button

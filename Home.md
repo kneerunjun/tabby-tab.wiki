@@ -80,3 +80,9 @@ Notice how any content for each of the tab content is in a 'div', all what you n
                 </div>
             </tabby-tab>
 ```
+
+Notice 
+1. tabby-tab element has user-access attribute, this can be pulled from the parent controller. Sets the user access level as an integer 
+2. each tabby-tab-content now as another attribute 'tabby-access', which determines which tab content would be shown
+
+All the tab contents that have lesser or equal tabby-access values (compared to user access) would be shown , rest of the tab contents would not be constructed at all. 

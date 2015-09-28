@@ -50,4 +50,33 @@ Lastly , boom add some div(s) and you are ready to go!
 ```
 Notice how any content for each of the tab content is in a 'div', all what you need to do make it a tab content pane is 
 * mark the 'div' with class='tabby-tab-content' :exclamation: failing to do so would leave out that div from the tabby entirely.
-* to get the appropriate button titles for each of the panes slap "tabby-title='some title here'" attribute on the same 'div'. The value of the attribute here then goes on to become the title on the button
+* to get the appropriate button titles for each of the panes slap "tabby-title='some title here'" attribute on the same 'div'. The value of the attribute here then goes on to become the title on the button.
+
+### Securing the tabs
+``` html
+ <div class="row">
+        <div class=" col-md-8 col-md-offset-2">
+            <tabby-tab user-access="0">
+                <br>
+                <div class='tabby-tab-content' tabby-title='Settings and Configuration' tabby-access="0">
+                    <p>
+                        TAB NUMBER 1 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, a, recusandae ea velit aliquid voluptatibus dolorum deleniti dolores sapiente delectus veniam praesentium quae modi. Vitae.
+                    </p>
+                </div>
+                <div class='tabby-tab-content' tabby-title='Administration' tabby-access="0">
+                    <p>
+                        TAB NUMBER 2 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit voluptatum iure illum repudiandae vero quia at impedit aliquid similique est.
+                    </p>
+                </div>
+                <div class='tabby-tab-content' tabby-title='Miscelleneous' tabby-access="0">
+                    <p>
+                        TAB NUMBER 3 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe, molestias.
+                    </p>
+                </div>
+                <div class='tabby-tab-content' tabby-title='Developer' tabby-access="1">
+                    <p>
+                        TAB NUMBER 4 : Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore nesciunt voluptatibus voluptatum eum assumenda. Repudiandae, est, laudantium, beatae, velit voluptatum dicta soluta quaerat nostrum blanditiis similique id possimus.
+                    </p>
+                </div>
+            </tabby-tab>
+```
